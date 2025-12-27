@@ -1,0 +1,51 @@
+# --- Maven / Java build output ---
+/target/
+*.class
+*.jar
+*.war
+*.ear
+
+# If you *do* want to version a release jar, add an exception like:
+# !/releases/*.jar
+
+# --- IDE files ---
+/.idea/
+*.iml
+/.vscode/
+
+# Eclipse
+/.classpath
+/.project
+/.settings/
+
+# NetBeans
+/nbproject/
+
+# IntelliJ out dir (if used)
+/out/
+
+# --- OS / tooling noise ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+
+# --- This workspace-specific stuff you almost never want in GitHub ---
+# Bundled server/build tools and generated decompilation artifacts
+/buildtools/
+/work/
+
+# Local helper binaries and jars checked into the folder
+/bin/
+/cfr.jar
+/paper-*.jar
+
+# Plugin runtime data (if you ever run the server from here)
+/plugins/
+
+# Player databases / generated configs if they appear under the repo
+**/PlayerDatabase/
+
+# If you keep a server folder in-repo, ignore common runtime files
+logs/
+world*/
